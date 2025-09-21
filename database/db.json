@@ -1,0 +1,100 @@
+{
+  "tickets": [
+    {
+      "id": "ea4a57f2-ee5b-46e3-982b-7e865d0de356",
+      "title": "Problema 1",
+      "description": "Ocurrio un horror en el sistema",
+      "status": "nuevo",
+      "priority": "medium"
+    },
+    {
+      "id": "ffd424cd-e583-4548-bf0e-3deadcbe58d0",
+      "title": "Problema serio",
+      "description": "se fue la luz ",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "ef10be6f-0665-4f40-85fb-eba754c91644",
+      "title": "Problema grave",
+      "description": "Se me perdio mi laptop  ",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "57add352-151b-4a14-911c-33bfc16780e9",
+      "title": "Prueba de correo",
+      "description": "Esto es una prueba de email desde la API",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    }
+  ],
+  "notifications": [
+    {
+      "id": "a6aed921-57c1-49f9-8113-f40e0194bc53",
+      "type": "email",
+      "message": "Nuevo ticket creado: Problema 1",
+      "status": "pending",
+      "ticketId": "ea4a57f2-ee5b-46e3-982b-7e865d0de356"
+    },
+    {
+      "id": "75493435-c498-41e0-b251-ec1fcb9dbf42",
+      "type": "email",
+      "message": "El ticket ea4a57f2-ee5b-46e3-982b-7e865d0de356 fue asignado a Mathias Villena",
+      "status": "pending",
+      "ticketId": "ea4a57f2-ee5b-46e3-982b-7e865d0de356"
+    },
+    {
+      "id": "dfab871e-b663-436b-a2a2-dd1bb78e9af8",
+      "type": "email",
+      "message": "El ticket ea4a57f2-ee5b-46e3-982b-7e865d0de356 fue asignado a undefined",
+      "status": "pending",
+      "ticketId": "ea4a57f2-ee5b-46e3-982b-7e865d0de356"
+    },
+    {
+      "id": "5c109d9a-74a2-41ee-afaa-b3a2e0eee53b",
+      "type": "email",
+      "message": "Nuevo ticket creado: Problema 2",
+      "status": "pending",
+      "ticketId": "71d88e77-350d-40a1-9533-776bab58c3dd"
+    },
+    {
+      "id": "2ae4098f-925f-480e-8484-c7c6ae348b33",
+      "type": "push",
+      "message": "El ticket 71d88e77-350d-40a1-9533-776bab58c3dd cambió a asignado",
+      "status": "pending",
+      "ticketId": "71d88e77-350d-40a1-9533-776bab58c3dd"
+    },
+    {
+      "id": "44242e3b-9734-4e11-bb3a-f40a53d5d86a",
+      "type": "email",
+      "message": "El ticket 71d88e77-350d-40a1-9533-776bab58c3dd fue asignado a Paolo Ramirez",
+      "status": "pending",
+      "ticketId": "71d88e77-350d-40a1-9533-776bab58c3dd"
+    },
+    {
+      "id": "5c19c8a0-18a6-4f44-99d8-e4b11c2a752a",
+      "type": "email",
+      "message": "Nuevo ticket creado: Problema serio",
+      "status": "pending",
+      "ticketId": "ffd424cd-e583-4548-bf0e-3deadcbe58d0"
+    },
+    {
+      "id": "2ad1348a-38ca-4fc3-b3ed-30ca01f127c6",
+      "type": "email",
+      "message": "Nuevo ticket creado: Problema grave",
+      "status": "pending",
+      "ticketId": "ef10be6f-0665-4f40-85fb-eba754c91644"
+    },
+    {
+      "id": "c8b2995d-4e16-460c-9c5e-bc7a3baefed5",
+      "type": "email",
+      "message": "Nuevo ticket creado: Prueba de correo",
+      "status": "pending",
+      "ticketId": "57add352-151b-4a14-911c-33bfc16780e9"
+    }
+  ]
+}
